@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS traffic_cache (server TEXT PRIMARY KEY, refreshed INTEGER NOT NULL, payload TEXT NOT NULL);

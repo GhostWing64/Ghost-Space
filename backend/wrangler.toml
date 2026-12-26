@@ -1,0 +1,14 @@
+name = "ghost-space-api"
+main = "index.mjs"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+OWNER_GITHUB_ID = "373827808"
+GITHUB_CLIENT_ID = "REPLACE_WITH_OAUTH_APP_CLIENT_ID"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ghost-space"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "migrations"

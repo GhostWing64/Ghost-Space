@@ -1,2 +1,1236 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="refresh" content="0;url=https://ghost-space.pramuogynes-9859.chatgpt.site/"><title>Ghost Space</title><style>html{color-scheme:dark;background:#080b0b;color:#e7f2ed;font-family:system-ui,sans-serif}body{display:grid;place-items:center;min-height:100vh;margin:0;text-align:center;padding:24px;box-sizing:border-box}main{max-width:480px}h1{font-size:clamp(2rem,7vw,3rem);letter-spacing:.08em}p{color:#a7b9b2;line-height:1.55}a{display:inline-block;background:#32df9c;color:#081510;font-weight:700;text-decoration:none;padding:14px 22px;border-radius:8px}a:focus-visible{outline:2px solid white;outline-offset:4px}</style></head><body><main><h1>GHOST SPACE</h1><p>Opening the current radar website. Account access is managed by the existing secure site.</p><a href="https://ghost-space.pramuogynes-9859.chatgpt.site/" rel="noreferrer">Open Ghost Space</a></main></body></html>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ghost Space | Simulation radar</title>
+<style>
+:root{color-scheme:dark;--green:#32df9c;--muted:#8b9b9b;--border:#283432;--panel:#111615;--bg:#060909;--violet:#b69bff;--amber:#ffc176;font-family:Inter,Arial,sans-serif}*{box-sizing:border-box}body{margin:0;background:#000;color:#e5efeb;font-size:16px;overflow:hidden}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;background:#141d1b;border:1px solid var(--border);border-radius:7px;padding:9px 12px}button:hover,button:focus-visible{border-color:var(--green);outline:none}button.active{background:#12352a;border-color:#32df9c;color:var(--green)}button.primary{background:var(--green);color:#082218;font-weight:700;border:0}button.danger{color:#ff9999}button:disabled{opacity:.5;cursor:default}input,select,textarea{background:#0b100f;border:1px solid #35403c;border-radius:6px;padding:10px;width:100%;min-width:0}input:focus,select:focus,textarea:focus{outline:2px solid #32df9c66}a{color:var(--green)}header{height:64px;display:flex;align-items:center;gap:14px;padding:0 20px;background:#0b100f;border-bottom:1px solid #27322e;position:relative;z-index:5}.brand{display:flex;align-items:center;gap:10px;white-space:nowrap;letter-spacing:3.5px;font-weight:800;font-size:18px}.ghost{color:var(--green);width:29px;height:29px}.badge{display:inline-flex;align-items:center;gap:8px;padding:5px 9px;border:1px solid #355446;color:#a6e3c9;border-radius:5px;font-size:12px;white-space:nowrap;letter-spacing:1px}.dot{width:7px;height:7px;border-radius:50%;display:inline-block;background:var(--green)}.search{flex:1;max-width:390px;margin-left:auto;position:relative}.search input{padding-left:34px}.search:before{content:'⌕';position:absolute;left:11px;top:8px;font-size:23px;color:var(--muted)}#results{position:absolute;top:45px;left:0;right:0;background:#111917;border:1px solid #35403c;max-height:300px;overflow:auto;z-index:8;border-radius:7px}#results button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--border);border-radius:0}.layout{display:flex;height:calc(100dvh - 64px);position:relative}.rail{width:60px;background:#0a100f;border-right:1px solid #23302a;padding:14px 8px;display:flex;flex-direction:column;gap:13px;align-items:center;z-index:3}.rail button{width:42px;height:42px;padding:0;font-size:21px;display:grid;place-items:center}.rail .bottom{margin-top:auto}.mapwrap{flex:1;position:relative;overflow:hidden;background:#000}.mapwrap svg#radar{width:100%;height:100%;display:block;touch-action:none;cursor:grab}.mapwrap svg:active{cursor:grabbing}.map-top{position:absolute;top:16px;left:20px;display:flex;gap:10px;pointer-events:none}.map-top span{background:#0c1411e8;border:1px solid #253a30;padding:8px 11px;border-radius:6px;font-size:12px;font-weight:700;letter-spacing:1px}.map-bottom{position:absolute;bottom:15px;left:20px;max-width:calc(100% - 90px);background:#0b1210e8;border:1px solid #27382f;border-radius:8px;padding:12px 14px;display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:#a2b3ad;pointer-events:none}.leg{display:flex;gap:6px;align-items:center}.swatch{width:19px;height:0;border-top:2px solid}.zoom{position:absolute;right:16px;bottom:20px;display:grid;gap:5px}.zoom button{width:41px;height:40px;padding:0;font-size:21px}.map-note{position:absolute;left:20px;top:57px;font-size:12px;color:#88958f;pointer-events:none}.drawer{width:370px;max-width:43vw;overflow:auto;background:#0e1513;border-left:1px solid #293a31;display:flex;flex-direction:column;z-index:4}.drawer[hidden]{display:none}.drawer-header{padding:18px 20px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:#0e1513;z-index:2}.drawer-header h2{margin:0;font-size:19px;letter-spacing:.2px}.drawer-body{padding:20px;display:flex;flex-direction:column;gap:16px}.section{border:1px solid #28372f;background:#111a17;border-radius:9px;padding:15px}.section h3{margin:0 0 11px;font-size:15px;color:#dce7e1}.muted{color:var(--muted);font-size:13px;line-height:1.55}.mono{font-family:ui-monospace,monospace;font-variant-numeric:tabular-nums}.green{color:var(--green)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{background:#09110e;border:1px solid #26362e;padding:12px 8px;border-radius:7px}.stat span{font-size:12px;color:#8da198;display:block;margin-bottom:7px}.stat strong{font-size:17px;font-family:ui-monospace,monospace}.route{display:flex;justify-content:space-between;align-items:center;gap:12px}.route strong{font-size:25px;letter-spacing:1px}.route .line{height:1px;background:var(--green);flex:1;text-align:center}.route .line:after{content:'✈';position:relative;top:-11px;color:var(--green);background:#111a17;padding:3px}.progress{height:5px;background:#283a31;border-radius:5px;overflow:hidden;margin:13px 0}.progress i{display:block;height:100%;background:var(--green)}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.kv{display:flex;flex-direction:column;gap:10px}.kv div{display:flex;justify-content:space-between;gap:12px;font-size:14px}.kv span{color:#92a49b}.form{display:flex;flex-direction:column;gap:12px}.form label{font-size:13px;display:block;color:#a9b9b1;margin-bottom:5px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tabs{display:flex;gap:5px;flex-wrap:wrap}.tabs button{flex:1;font-size:13px;padding:10px 6px}.traffic{display:flex;gap:10px;flex-wrap:wrap}.traffic span{font-size:13px}.up{color:#4ce1a2}.ground{color:var(--violet)}.down{color:var(--amber)}.position{display:inline-flex;gap:5px}.position button{font:700 13px ui-monospace,monospace;padding:6px 9px}.position .on{background:#154c36;color:#b1f6d2;border-color:#2b9668}.filters{position:absolute;right:120px;top:57px;width:315px;max-height:calc(100vh - 80px);overflow:auto;background:#101815;border:1px solid #334239;border-radius:9px;padding:16px;z-index:15;box-shadow:0 10px 40px #000b}.filters label{display:flex;align-items:center;gap:10px;padding:7px 0;font-size:14px}.filters input[type=checkbox]{width:auto;accent-color:var(--green)}#toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:30;background:#19382b;border:1px solid #398a64;border-radius:8px;padding:12px 20px;max-width:90vw;box-shadow:0 8px 25px #0009}#toast[hidden], [hidden]{display:none!important}.popup{position:absolute;top:85px;left:25px;z-index:10;background:#111b17;border:1px solid #3b8c67;border-radius:9px;min-width:250px;max-width:360px;box-shadow:0 12px 24px #0008;padding:15px}.popup h3{margin:0 0 12px;font-size:16px}.popup pre{white-space:pre-wrap;font:13px/1.6 ui-monospace,monospace;color:#cbd8cf;margin:12px 0 0}.list-item{display:flex;flex-direction:column;gap:6px;padding:11px 0;border-bottom:1px solid var(--border);font-size:14px}.list-item:last-child{border-bottom:0}.empty{color:var(--muted);padding:10px 0;font-size:14px}.airport-label{font-size:11px;font-weight:700;fill:#edf3ee;paint-order:stroke;stroke:#030605;stroke-width:2.5;stroke-linejoin:round}.region{font-size:11px;letter-spacing:2px;fill:#4cc49a;font-weight:650}.aircraft-label{fill:#fff;font-size:10px;font-family:ui-monospace,monospace;paint-order:stroke;stroke:#020504;stroke-width:2.5}.waypoint-label{fill:#83938d;font-size:8px;letter-spacing:.5px}.clickable{cursor:pointer}.clickable:hover{filter:drop-shadow(0 0 5px #4ce1a2)}.smallcaps{font-size:11px;font-weight:700;letter-spacing:1.5px;color:#8aa698}.error{color:#ffac9f}.mobile-only{display:none}
+@media(max-width:850px){header{padding:0 10px;gap:7px}.brand{font-size:14px;letter-spacing:2px}.badge{font-size:10px;padding:4px}.header-text{display:none}.rail{width:49px;padding:8px 4px}.rail button{width:38px;height:38px}.drawer{position:absolute;right:0;top:0;bottom:0;max-width:92vw;width:350px;box-shadow:-10px 0 35px #0009}.map-top{left:10px;top:10px}.map-note{left:10px;top:50px}.map-bottom{left:10px;font-size:10px;gap:8px}.filters{right:8px}.search{max-width:200px}.search input{font-size:13px}.mobile-only{display:block}.map-top span:nth-child(2){display:none}}
+</style></head>
+<body><header><div class="brand"><svg class="ghost" viewBox="0 0 32 32" fill="currentColor"><path d="M5 18V13a11 11 0 0 1 22 0v5l3 8-7-3-7 5-7-5-7 3z"/><circle cx="12" cy="13" r="2" fill="#081911"/><circle cx="20" cy="13" r="2" fill="#081911"/></svg>GHOST SPACE</div><span class="badge" id="feedBadge">OFFLINE</span><select id="serverSelect" aria-label="Select ATC24 server" style="width:auto;max-width:180px;font-size:13px"><option value="rp">RP server · unavailable</option><option value="main">ATC24 Main</option><option value="event">ATC24 Event</option></select><button id="aircraftButton" data-tool="traffic" title="Show all aircraft in the selected server">✈ <span class="header-text">Aircraft</span> <b id="aircraftTotal">—</b></button><div class="search"><input id="search" aria-label="Search aircraft or airport" placeholder="Search callsign or ICAO" autocomplete="off"><div id="results" hidden></div></div><button id="filterButton" aria-expanded="false">☷ <span class="header-text">Filters</span></button><button id="roleButton">◉ <span class="header-text">Roles</span></button><button id="accountButton" title="Account">◎</button></header>
+<div id="filterPop" class="filters" hidden><div class="row"><strong>Map preferences</strong><button id="resetFilters">Reset</button></div><div id="filterList"></div><label>Airline</label><select id="airlineFilter"></select><label>Aircraft</label><select id="aircraftFilter"></select><p class="muted">Saved to this browser only.</p></div>
+<div class="layout"><nav class="rail" aria-label="Tools"><button class="active" data-tool="radar" title="Radar" aria-label="Radar">⌖</button><button data-tool="pilot" title="Flight maker" aria-label="Flight maker">✈</button><button data-tool="atc" title="ATC workspace" aria-label="ATC workspace">♜</button><button data-tool="traffic" title="Server aircraft" aria-label="Server aircraft">≋</button><button data-tool="mapsetup" title="Map setup" aria-label="Map setup">◫</button><button data-tool="airports" title="Airports and traffic" aria-label="Airports and traffic">▤</button><button data-tool="plans" title="My flight plans" aria-label="My flight plans">▱</button><button data-tool="admin" id="adminNav" title="Admin control panel" aria-label="Admin control panel" hidden>⚿</button><button class="bottom" data-tool="help" title="Help and reports" aria-label="Help and reports">?</button></nav>
+<main class="mapwrap" id="mapwrap"><svg id="radar" viewBox="-128 -100 1560 1280" role="application" aria-label="Interactive PTFS reference-map radar"><defs><clipPath id="worldClip" clipPathUnits="userSpaceOnUse"><rect x="-128" y="-100" width="1560" height="1280"/></clipPath><mask id="hideMapNames" maskUnits="userSpaceOnUse" x="0" y="0" width="1280" height="1012"><rect width="1280" height="1012" fill="white"/><rect x="471.13" y="91.41" width="75.29" height="46.24" fill="black"/><rect x="940.10" y="259.18" width="69.92" height="44.09" fill="black"/><rect x="259.23" y="447.39" width="110.79" height="45.17" fill="black"/><rect x="615.26" y="416.20" width="65.61" height="37.64" fill="black"/><rect x="581.92" y="462.44" width="131.23" height="35.49" fill="black"/><rect x="1055.19" y="401.14" width="94.66" height="39.79" fill="black"/><rect x="524.91" y="799.06" width="111.87" height="80.66" fill="black"/><rect x="977.75" y="910.91" width="120.47" height="45.17" fill="black"/><rect x="104.34" y="718.40" width="169.95" height="46.24" fill="black"/><rect x="892.77" y="644.20" width="104.34" height="38.72" fill="black"/><rect x="441.01" y="309.73" width="69.92" height="65.60" fill="black"/><rect x="660.44" y="630.21" width="57.01" height="60.23" fill="black"/><rect x="220.50" y="632.37" width="59.16" height="35.49" fill="black"/></mask><filter id="referencePalette" color-interpolation-filters="sRGB" x="0%" y="0%" width="100%" height="100%"><feColorMatrix type="matrix" values=".25 .55 -.55 0 -.02   .25 .55 -.55 0 -.02   .25 .55 -.55 0 -.02   0 0 0 1 0"/><feComponentTransfer><feFuncR type="table" tableValues="0 .14 .21 .25 .29 .33"/><feFuncG type="table" tableValues="0 .14 .21 .25 .29 .33"/><feFuncB type="table" tableValues="0 .14 .21 .25 .29 .33"/></feComponentTransfer></filter><filter id="terrain"><feTurbulence type="fractalNoise" baseFrequency=".025" numOctaves="3" seed="12" result="noise"/><feDiffuseLighting in="noise" lighting-color="#727c78" surfaceScale="2" result="light"><feDistantLight azimuth="225" elevation="35"/></feDiffuseLighting><feComposite in="light" in2="SourceGraphic" operator="in" result="tex"/><feBlend in="SourceGraphic" in2="tex" mode="multiply"/></filter><pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="#1b2b25" stroke-width=".4"/></pattern><g id="plane-shape"><path d="M0 -12 Q2 -12 2 -7 L2 -2 L10 3 L10 5 L2 2 L2 9 L5 11 L5 12 L0 10 L-5 12 L-5 11 L-2 9 L-2 2 L-10 5 L-10 3 L-2 -2 L-2 -7 Q-2 -12 0 -12Z" fill="currentColor"/></g></defs><rect x="-128" y="-100" width="1560" height="1280" fill="#000"/><g id="world"><image id="referenceMap" href="assets/ptfs-reference.webp" x="0" y="0" width="1280" height="1012" preserveAspectRatio="xMidYMid meet" filter="url(#referencePalette)" mask="url(#hideMapNames)"/><image id="customMap" x="0" y="0" width="1280" height="1012" preserveAspectRatio="xMidYMid meet" style="display:none"/><rect id="gridLayer" x="-128" y="-100" width="1560" height="1280" fill="url(#grid)" opacity=".55"/><g id="localLayer" clip-path="url(#worldClip)"></g><g id="sectorLayer" clip-path="url(#worldClip)"></g><g id="islandLabelLayer"></g><g id="waypointLayer" clip-path="url(#worldClip)"></g><g id="routeLayer"></g><g id="airportLayer"></g><g id="planeLayer"></g></g></svg><div class="map-top"><span><i class="dot"></i> ATC24 RADAR</span><span id="trafficCount">— aircraft</span></div><div class="map-note">Provided PTFS map · no verified aircraft calibration</div><div id="liveStatus" style="position:absolute;left:20px;top:82px;max-width:390px;padding:12px 14px;background:#0b1411e8;border:1px solid #263d32;border-radius:8px;font-size:13px;color:#c5d5cd">Waiting for ATC24 data…</div><div id="popup" class="popup" hidden></div><div class="map-bottom"><span class="leg"><i class="swatch" style="border-color:#32bd86"></i>Island sector</span><span class="leg"><i class="swatch" style="border-color:#d6e0d9"></i>Airport sector</span><span class="leg green">■ ATC active</span><span class="up">▲ Departing</span><span class="ground">■ Ground</span><span class="down">▼ Arriving</span></div><div class="zoom"><button id="zoomIn" aria-label="Zoom in">+</button><button id="zoomOut" aria-label="Zoom out">−</button><button id="resetMap" aria-label="Fit entire map" title="Fit entire map">⌖</button></div></main>
+<aside id="drawer" class="drawer" hidden><div class="drawer-header"><h2 id="drawerTitle"></h2><button id="closeDrawer" aria-label="Close panel">×</button></div><div id="drawerBody" class="drawer-body"></div></aside></div><div id="toast" role="status" hidden></div>
+<script src="config.js"></script><script>
+const DATA={
+  "airports": [
+    [
+      "IRFD",
+      "Greater Rockford",
+      "Rockford",
+      641,
+      742.13,
+      "large"
+    ],
+    [
+      "IMLR",
+      "Mellor International",
+      "Rockford",
+      468,
+      646.56,
+      "large"
+    ],
+    [
+      "IGAR",
+      "Air Base Garry",
+      "Rockford",
+      483,
+      787.11,
+      "military"
+    ],
+    [
+      "IBLT",
+      "Boltic Airfield",
+      "Rockford",
+      532,
+      689.28,
+      "small"
+    ],
+    [
+      "ITRC",
+      "Training Centre",
+      "Rockford",
+      649,
+      829.84,
+      "small"
+    ],
+    [
+      "ITKO",
+      "Tokyo International",
+      "Orenji",
+      577,
+      163.04,
+      "large"
+    ],
+    [
+      "IDCS",
+      "Saba Airport",
+      "Orenji",
+      650,
+      47.23,
+      "small"
+    ],
+    [
+      "IBRD",
+      "Bird Island Airfield",
+      "Orenji",
+      661,
+      124.81,
+      "small"
+    ],
+    [
+      "IPPH",
+      "Perth International",
+      "Perth",
+      857,
+      292.36,
+      "large"
+    ],
+    [
+      "ILKL",
+      "Lukla Airport",
+      "Perth",
+      954,
+      337.33,
+      "small"
+    ],
+    [
+      "IKFL",
+      "Keflavik International",
+      "Grindavik",
+      214,
+      489.13,
+      "large"
+    ],
+    [
+      "ITEY",
+      "Pingeyri Airport",
+      "Grindavik",
+      225,
+      410.42,
+      "small"
+    ],
+    [
+      "IBTH",
+      "Saint Barthelemy",
+      "Saint Barthelemy",
+      729,
+      461.02,
+      "small"
+    ],
+    [
+      "IUFO",
+      "UFO Base",
+      "Saint Barthelemy",
+      754,
+      477.89,
+      "special"
+    ],
+    [
+      "IZOL",
+      "Izolirani International",
+      "Izolirani",
+      1140,
+      547.6,
+      "large"
+    ],
+    [
+      "IJAF",
+      "Al Najaf",
+      "Izolirani",
+      1140,
+      470.02,
+      "small"
+    ],
+    [
+      "ISCM",
+      "RAF Scampton",
+      "Izolirani",
+      1064,
+      452.03,
+      "military"
+    ],
+    [
+      "ILAR",
+      "Larnaca International",
+      "Cyprus",
+      922,
+      848.96,
+      "large"
+    ],
+    [
+      "IPAP",
+      "Paphos International",
+      "Cyprus",
+      1007,
+      880.44,
+      "large"
+    ],
+    [
+      "IBAR",
+      "Barra Airport",
+      "Cyprus",
+      959,
+      919.8,
+      "small"
+    ],
+    [
+      "IHEN",
+      "Henstridge Airfield",
+      "Cyprus",
+      848,
+      955.78,
+      "small"
+    ],
+    [
+      "IIAB",
+      "McConnell AFB",
+      "Cyprus",
+      917,
+      953.53,
+      "military"
+    ],
+    [
+      "ISAU",
+      "Sauthamptona Airport",
+      "Sauthamptona",
+      178,
+      790.48,
+      "small"
+    ],
+    [
+      "ISKP",
+      "Skopelos Airfield",
+      "Skopelos",
+      945,
+      642.06,
+      "small"
+    ],
+    [
+      "IORG",
+      "Oil Rig (community code)",
+      "Offshore",
+      249,
+      647.68,
+      "special"
+    ],
+    [
+      "CVN",
+      "USS Carrier (placeholder code)",
+      "Offshore",
+      478,
+      338.46,
+      "special"
+    ],
+    [
+      "TVO",
+      "Tavaro Seabase (community label)",
+      "Grindavik",
+      225,
+      513.87,
+      "special"
+    ],
+    [
+      "SHV",
+      "Sea Haven (community label)",
+      "Perth",
+      912,
+      275.49,
+      "special"
+    ],
+    [
+      "OWO",
+      "Waterloo (community label)",
+      "Rockford",
+      638,
+      627.44,
+      "special"
+    ],
+    [
+      "HMS",
+      "HMS Carrier (placeholder code)",
+      "Offshore",
+      691,
+      657.8,
+      "special"
+    ]
+  ],
+  "airlines": [
+    "Aer Lingus",
+    "Aer Lingus Regional",
+    "Aeroflot",
+    "Air Canada",
+    "Air France",
+    "Air New Zealand",
+    "AirBaltic",
+    "American Airlines",
+    "Azul",
+    "Azul Conecta",
+    "British Airways",
+    "Cathay Pacific",
+    "Cebu Pacific",
+    "Condor",
+    "Delta",
+    "DHL",
+    "easyJet",
+    "Emirates",
+    "FedEx",
+    "Flybe",
+    "Iberia",
+    "Jet2",
+    "JetBlue",
+    "KLM",
+    "Korean Air",
+    "Korean Air Cargo",
+    "LOT",
+    "Lufthansa",
+    "Pan Am",
+    "Qantas",
+    "Qatar Airways",
+    "Ryanair",
+    "Scandinavian Airlines",
+    "Singapore Airlines",
+    "Southwest",
+    "Spirit",
+    "Swiss",
+    "Thai Airways",
+    "Thomas Cook",
+    "TUI",
+    "Turkish Airlines",
+    "United Airlines",
+    "UPS",
+    "Wizz Air",
+    "Yeti Airlines",
+    "Private / other"
+  ],
+  "aircraft": [
+    "Airbus A220",
+    "Airbus A320",
+    "Airbus A330",
+    "Airbus A340",
+    "Airbus A350",
+    "Airbus A380",
+    "Boeing 707",
+    "Boeing 727",
+    "Boeing 737",
+    "Boeing 747",
+    "Boeing 757",
+    "Boeing 767",
+    "Boeing 777",
+    "Boeing 787",
+    "ATR 72",
+    "Dash 8",
+    "Embraer E190",
+    "Concorde",
+    "Cessna 172",
+    "Piper Cub",
+    "Twin Otter",
+    "Antonov An-225",
+    "C-130 Hercules",
+    "F-16",
+    "Helicopter",
+    "Other"
+  ],
+  "sectors": [
+    [
+      "ORENJI CONTROL",
+      "360.68,-37.65 763.29,-37.65 763.29,323.48 476.95,323.48 476.95,363.60",
+      501.2,
+      18.2
+    ],
+    [
+      "PERTH CONTROL",
+      "763.29,-37.65 1355.05,-37.65 1355.05,318.24 1153.75,314.75 1051.36,360.11 983.68,417.68 895.18,417.68 843.12,447.34 813.61,349.64 763.29,323.48",
+      947.2,
+      93.2
+    ],
+    [
+      "GRINDAVIK CONTROL",
+      "-10.69,-37.65 360.68,-37.65 476.95,363.60 430.09,485.72 348.53,552.02 348.53,716.01 204.49,656.69 -10.69,635.76",
+      48.3,
+      372.3
+    ],
+    [
+      "SAINT BARTHELEMY CONTROL",
+      "476.95,323.48 763.29,323.48 813.61,349.64 843.12,447.34 999.30,607.84 999.30,675.88 1014.92,688.10 796.26,752.65 780.64,649.71 742.46,571.21 430.09,485.72 476.95,363.60",
+      518.6,
+      356.6
+    ],
+    [
+      "ROCKFORD CONTROL",
+      "430.09,485.72 742.46,571.21 780.64,649.71 796.26,752.65 813.61,801.49 695.61,862.55 695.61,1132.97 426.62,1132.97 426.62,829.41 348.53,752.65 348.53,716.01 348.53,552.02",
+      444.0,
+      559.0
+    ],
+    [
+      "IZOLIRANI CONTROL",
+      "843.12,447.34 895.18,417.68 983.68,417.68 1051.36,360.11 1153.75,314.75 1355.05,318.24 1355.05,789.28 1056.57,728.22 1014.92,688.10 999.30,675.88 999.30,607.84",
+      1065.2,
+      396.7
+    ],
+    [
+      "CYPRUS CONTROL",
+      "796.26,752.65 1014.92,688.10 1056.57,728.22 1355.05,789.28 1355.05,1132.97 695.61,1132.97 695.61,862.55 813.61,801.49",
+      1025.3,
+      967.2
+    ],
+    [
+      "SAUTHAMPTONA CONTROL",
+      "-10.69,635.76 204.49,656.69 348.53,716.01 348.53,752.65 426.62,829.41 426.62,1132.97 -10.69,1132.97",
+      24.0,
+      677.6
+    ]
+  ],
+  "waypoints": [
+    [
+      "NIKON",
+      555.04,
+      53.06
+    ],
+    [
+      "SHELL",
+      405.8,
+      74.0
+    ],
+    [
+      "SHIBA",
+      489.1,
+      103.66
+    ],
+    [
+      "CHILY",
+      718.17,
+      74.0
+    ],
+    [
+      "HONDA",
+      747.67,
+      131.57
+    ],
+    [
+      "CRAZY",
+      874.35,
+      131.57
+    ],
+    [
+      "WOTAN",
+      1035.74,
+      152.51
+    ],
+    [
+      "WAGON",
+      1138.13,
+      185.65
+    ],
+    [
+      "LETSE",
+      633.13,
+      131.57
+    ],
+    [
+      "ASTRO",
+      518.6,
+      180.42
+    ],
+    [
+      "BULLY",
+      327.71,
+      189.14
+    ],
+    [
+      "GALEG",
+      450.92,
+      229.27
+    ],
+    [
+      "PIPER",
+      542.89,
+      236.25
+    ],
+    [
+      "ONDER",
+      622.72,
+      258.93
+    ],
+    [
+      "KNIFE",
+      693.87,
+      241.48
+    ],
+    [
+      "CROIS",
+      841.38,
+      217.06
+    ],
+    [
+      "WELLS",
+      938.56,
+      224.03
+    ],
+    [
+      "SQUID",
+      1060.04,
+      229.27
+    ],
+    [
+      "ZESTA",
+      1165.9,
+      257.18
+    ],
+    [
+      "FROOT",
+      261.76,
+      267.65
+    ],
+    [
+      "EURAD",
+      393.65,
+      292.07
+    ],
+    [
+      "BOBOS",
+      194.08,
+      333.94
+    ],
+    [
+      "BLANK",
+      419.68,
+      351.39
+    ],
+    [
+      "OPEP",
+      513.39,
+      311.26
+    ],
+    [
+      "GERLD",
+      508.19,
+      339.18
+    ],
+    [
+      "RENOR",
+      553.31,
+      351.39
+    ],
+    [
+      "JOOPY",
+      653.96,
+      340.92
+    ],
+    [
+      "ALLRY",
+      747.67,
+      313.01
+    ],
+    [
+      "TINDR",
+      791.05,
+      267.65
+    ],
+    [
+      "SIRAX",
+      808.41,
+      319.99
+    ],
+    [
+      "BRAIN",
+      935.09,
+      295.56
+    ],
+    [
+      "DONUT",
+      985.42,
+      302.54
+    ],
+    [
+      "KELLA",
+      1039.21,
+      304.29
+    ],
+    [
+      "UDMUG",
+      1209.28,
+      354.88
+    ],
+    [
+      "TALIS",
+      952.44,
+      382.79
+    ],
+    [
+      "SISTA",
+      1018.39,
+      368.84
+    ],
+    [
+      "PROBE",
+      594.96,
+      393.26
+    ],
+    [
+      "DINER",
+      714.7,
+      400.24
+    ],
+    [
+      "ROMAN",
+      768.49,
+      389.77
+    ],
+    [
+      "CAMEL",
+      902.12,
+      438.62
+    ],
+    [
+      "DUNKS",
+      988.89,
+      440.36
+    ],
+    [
+      "ROSMO",
+      1096.48,
+      401.98
+    ],
+    [
+      "LLIME",
+      1240.52,
+      415.94
+    ],
+    [
+      "ACRES",
+      145.49,
+      391.51
+    ],
+    [
+      "THENR",
+      260.03,
+      368.84
+    ],
+    [
+      "YOUTH",
+      336.38,
+      410.71
+    ],
+    [
+      "UWAIS",
+      93.43,
+      442.11
+    ],
+    [
+      "HAWKN",
+      260.03,
+      442.11
+    ],
+    [
+      "GOLON",
+      169.79,
+      478.74
+    ],
+    [
+      "FRANK",
+      98.64,
+      525.85
+    ],
+    [
+      "WILLO",
+      423.15,
+      461.3
+    ],
+    [
+      "WELSH",
+      553.31,
+      457.81
+    ],
+    [
+      "RESUC",
+      673.05,
+      463.04
+    ],
+    [
+      "INDEX",
+      610.57,
+      496.19
+    ],
+    [
+      "VOICE",
+      796.26,
+      459.55
+    ],
+    [
+      "GAVIN",
+      740.73,
+      520.61
+    ],
+    [
+      "SILVA",
+      855.26,
+      518.87
+    ],
+    [
+      "CYRIL",
+      959.39,
+      510.15
+    ],
+    [
+      "TRESN",
+      1046.15,
+      511.89
+    ],
+    [
+      "MORRD",
+      1209.28,
+      483.98
+    ],
+    [
+      "DIZZI",
+      1204.07,
+      559.0
+    ],
+    [
+      "DOGGO",
+      1056.57,
+      583.42
+    ],
+    [
+      "ABSRS",
+      1259.61,
+      576.44
+    ],
+    [
+      "BILLO",
+      1172.84,
+      625.29
+    ],
+    [
+      "JUSTY",
+      1082.6,
+      675.88
+    ],
+    [
+      "DETOX",
+      1171.1,
+      693.33
+    ],
+    [
+      "CHAIN",
+      1257.87,
+      707.29
+    ],
+    [
+      "CLEAR",
+      895.18,
+      663.67
+    ],
+    [
+      "ANYMS",
+      830.97,
+      703.8
+    ],
+    [
+      "DELET",
+      975.0,
+      625.29
+    ],
+    [
+      "CAWZE",
+      877.82,
+      585.16
+    ],
+    [
+      "OCEEN",
+      794.52,
+      560.74
+    ],
+    [
+      "SETHR",
+      707.76,
+      585.16
+    ],
+    [
+      "ENDER",
+      463.07,
+      511.89
+    ],
+    [
+      "KENED",
+      551.57,
+      545.04
+    ],
+    [
+      "CELAR",
+      286.06,
+      560.74
+    ],
+    [
+      "THACC",
+      98.64,
+      614.82
+    ],
+    [
+      "SHREK",
+      192.35,
+      627.03
+    ],
+    [
+      "SPACE",
+      289.53,
+      644.48
+    ],
+    [
+      "SAMPE",
+      384.97,
+      620.06
+    ],
+    [
+      "SUNST",
+      407.53,
+      560.74
+    ],
+    [
+      "BUCCA",
+      470.01,
+      599.12
+    ],
+    [
+      "KUNAV",
+      549.84,
+      609.59
+    ],
+    [
+      "HANNA",
+      589.75,
+      611.33
+    ],
+    [
+      "ICTAM",
+      534.22,
+      632.27
+    ],
+    [
+      "QUEEN",
+      647.02,
+      672.39
+    ],
+    [
+      "ATPEV",
+      726.84,
+      679.37
+    ],
+    [
+      "LAVNO",
+      693.87,
+      695.07
+    ],
+    [
+      "MOGTA",
+      553.31,
+      757.88
+    ],
+    [
+      "EXMOR",
+      476.95,
+      798.0
+    ],
+    [
+      "PEPUL",
+      584.54,
+      811.96
+    ],
+    [
+      "GODLU",
+      706.02,
+      796.26
+    ],
+    [
+      "LAZER",
+      756.35,
+      818.94
+    ],
+    [
+      "JAMSI",
+      765.02,
+      742.18
+    ],
+    [
+      "LOGAN",
+      464.8,
+      724.73
+    ],
+    [
+      "BEANS",
+      388.44,
+      705.54
+    ],
+    [
+      "HACKE",
+      109.05,
+      719.5
+    ],
+    [
+      "KROTE",
+      138.55,
+      770.09
+    ],
+    [
+      "GEORG",
+      195.82,
+      749.16
+    ],
+    [
+      "SEEKS",
+      291.26,
+      778.81
+    ],
+    [
+      "HECKS",
+      88.22,
+      825.92
+    ],
+    [
+      "PACKT",
+      164.58,
+      846.85
+    ],
+    [
+      "BARNI",
+      275.65,
+      829.41
+    ],
+    [
+      "STACK",
+      260.03,
+      883.49
+    ],
+    [
+      "ALDER",
+      379.77,
+      862.55
+    ],
+    [
+      "HOGGS",
+      365.88,
+      927.1
+    ],
+    [
+      "WASTE",
+      157.64,
+      937.57
+    ],
+    [
+      "ROBUX",
+      322.5,
+      1016.08
+    ],
+    [
+      "DEATH",
+      473.48,
+      1012.59
+    ],
+    [
+      "TRELN",
+      563.72,
+      989.91
+    ],
+    [
+      "REAPR",
+      657.43,
+      972.46
+    ],
+    [
+      "EMJAY",
+      518.6,
+      886.98
+    ],
+    [
+      "ODOKU",
+      633.13,
+      888.72
+    ],
+    [
+      "ACIDS",
+      570.66,
+      925.36
+    ],
+    [
+      "GRASS",
+      867.41,
+      782.3
+    ],
+    [
+      "RENTS",
+      947.24,
+      740.43
+    ],
+    [
+      "KINDL",
+      990.62,
+      798.0
+    ],
+    [
+      "JACKI",
+      1035.74,
+      818.94
+    ],
+    [
+      "DEBUG",
+      1171.1,
+      818.94
+    ],
+    [
+      "BOBUX",
+      1096.48,
+      880.0
+    ],
+    [
+      "NUBER",
+      1256.14,
+      897.45
+    ],
+    [
+      "AQWRT",
+      836.17,
+      892.21
+    ],
+    [
+      "CANDL",
+      782.38,
+      921.87
+    ],
+    [
+      "FORIA",
+      745.93,
+      953.27
+    ],
+    [
+      "DIR",
+      808.41,
+      988.16
+    ],
+    [
+      "FORCE",
+      886.5,
+      1026.55
+    ],
+    [
+      "MASEV",
+      964.59,
+      1028.29
+    ],
+    [
+      "ALTRS",
+      1049.63,
+      1026.55
+    ],
+    [
+      "MUONE",
+      1082.6,
+      949.78
+    ],
+    [
+      "JAZZR",
+      1169.37,
+      956.76
+    ],
+    [
+      "HUNTR",
+      994.09,
+      921.87
+    ]
+  ],
+  "islandLabels": [
+    [
+      "ORENJI",
+      485,
+      112.44
+    ],
+    [
+      "PERTH",
+      982,
+      297.98
+    ],
+    [
+      "GRINDAVIK",
+      272,
+      438.53
+    ],
+    [
+      "SAINT BARTHÉLEMY",
+      571,
+      482.39
+    ],
+    [
+      "IZOLIRANI",
+      1161,
+      423.92
+    ],
+    [
+      "GREATER ROCKFORD",
+      515,
+      878.19
+    ],
+    [
+      "CYPRUS",
+      1046,
+      936.66
+    ],
+    [
+      "SAUTHAMPTONA",
+      102,
+      766.87
+    ],
+    [
+      "SKOPELOS",
+      974,
+      653.3
+    ]
+  ],
+  "airportSectors": [
+    [
+      "ITKO",
+      "439.34,39.86 523.80,39.86 567.06,60.31 595.90,60.31 632.98,95.08 694.78,95.08 735.98,131.89 735.98,215.74 690.66,248.45 618.56,260.72 439.34,232.09",
+      true
+    ],
+    [
+      "IPPH",
+      "764.82,219.82 871.94,219.82 931.68,232.09 995.54,283.22 995.54,328.21 921.38,426.37 865.76,455.00 828.68,358.88 764.82,326.16",
+      true
+    ],
+    [
+      "IBTH",
+      "550.58,395.69 651.52,356.84 828.68,358.88 865.76,455.00 791.60,571.56 740.10,573.61 550.58,520.44",
+      true
+    ],
+    [
+      "IRFD",
+      "550.58,520.44 740.10,573.61 799.84,663.59 826.62,806.74 696.84,868.09 696.84,896.72 534.10,896.72 534.10,698.36 511.44,686.08 534.10,659.50 550.58,618.60",
+      true
+    ],
+    [
+      "IKFL",
+      "78.96,449.74 134.26,399.04 254.06,379.77 333.94,418.31 343.15,555.20 281.71,560.27 85.10,560.27",
+      true
+    ],
+    [
+      "ILAR",
+      "819.31,748.87 993.39,702.23 993.39,775.23 966.77,821.88 966.77,857.37 927.86,870.55",
+      false
+    ]
+  ],
+  "referenceNotes": {
+    "source": "User-provided ATC24 radar screenshots and enroute reference chart",
+    "control": "Traced visible lines from reference chart; Skopelos shares the central control region in that reference.",
+    "local": "Six visible airport outlines including partial Larnaca; unseen outlines not fabricated.",
+    "waypoints": "Triangle-centre transcription from screenshot and landmark registration; a few tiny labels are uncertain."
+  }
+}
+;
+const $=id=>document.getElementById(id), E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const airport=code=>DATA.airports.find(a=>a[0]===code);
+const fmt=t=>new Date(t).toLocaleString();const options=(items,selected)=>items.map(x=>'<option '+(x===selected?'selected':'')+'>'+E(x)+'</option>').join('');
+const airportOptions=selected=>DATA.airports.map(a=>'<option value="'+a[0]+'" '+(a[0]===selected?'selected':'')+'>'+a[0]+' — '+E(a[1])+'</option>').join('');
+const largeCodes=['IRFD','ITKO','IPPH','IKFL','ILAR','IZOL','IMLR','IPAP','IBTH','ISAU'];
+let flights=[],liveFeed={status:'connecting',fetchedAt:null,flights:[]},trafficServer='rp',requestGeneration=0,trail=new Map(),mapImage='',calibration=null,calPick=null,trafficQuery='';
+const API_ORIGIN=(()=>{try{const u=new URL(window.GHOST_CONFIG?.apiOrigin||'');return u.protocol==='https:'&&u.hostname.endsWith('.workers.dev')&&u.pathname==='/'&&!u.username&&!u.password&&!u.search&&!u.hash?u.origin:''}catch{return ''}})();
+let sessionToken='';try{sessionToken=sessionStorage.getItem('ghost-session')||''}catch{};
+let state={me:null,plans:[],positions:[]},selected=null,view='radar',panelAirport=null,currentRole='Observer',zoom=1,tx=0,ty=0;
+try{const stored=localStorage.getItem('ghost-server');trafficServer=['main','event','rp'].includes(stored)?stored:'rp';}catch{}
+$('serverSelect').value=trafficServer;
+try{const c=JSON.parse(localStorage.getItem('ghost-calibration-v1')||'null');if(c&&['x1','z1','px1','py1','x2','z2','px2','py2'].every(k=>Number.isFinite(c[k]))&&c.x1!==c.x2&&c.z1!==c.z2&&c.px1!==c.px2&&c.py1!==c.py2)calibration=c;}catch{}
+const formatValue=(n,unit='')=>n===null||n===undefined||!Number.isFinite(n)?'—':Math.round(n).toLocaleString()+unit;
+const defaultFilters={sectors:true,local:true,airports:true,aircraft:true,waypoints:true,grid:false,paths:true,names:true,airline:'All airlines',type:'All aircraft'};
+let filters={...defaultFilters};try{Object.assign(filters,JSON.parse(localStorage.getItem('ghost-filters-v2')||'{}'))}catch{}
+const ns='http://www.w3.org/2000/svg';function svg(tag,attr={},txt){let e=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attr))e.setAttribute(k,v);if(txt!=null)e.textContent=txt;return e}
+function add(parent,tag,attr,txt){let e=svg(tag,attr,txt);parent.append(e);return e}
+function posFor(a,p){return state.positions.find(x=>x.airport===a&&x.position===p)}
+function counts(code){return ['—','—','—']}
+function xy(f){if(!calibration||!Number.isFinite(f.x)||!Number.isFinite(f.z))return null;const c=calibration;const x=(f.x-c.x1)/(c.x2-c.x1)*(c.px2-c.px1)+c.px1;const y=(f.z-c.z1)/(c.z2-c.z1)*(c.py2-c.py1)+c.py1;return Number.isFinite(x)&&Number.isFinite(y)&&x>=0&&x<=1280&&y>=0&&y<=1012?[x,y]:null}
+function updateTrafficStatus(){
+ const status=liveFeed.status;const mapped=flights.filter(f=>xy(f)).length;
+ $('aircraftTotal').textContent=status==='available'?flights.length:'—';
+ $('feedBadge').textContent=status==='available'?'FEED AVAILABLE':status==='connecting'?'CONNECTING':'FEED OFFLINE';
+ $('feedBadge').style.color=status==='available'?'#32df9c':'#ffc176';
+ $('liveStatus').textContent=status==='available'?(flights.length+' aircraft received · '+mapped+' plotted'+(!calibration?' · open Aircraft to view telemetry or calibrate the map.':'')):(status==='connecting'?'Connecting to selected ATC24 server…':trafficServer==='rp'?'RP server telemetry not connected · no aircraft fabricated.':!API_ORIGIN?'Standalone radar · backend not connected.':!sessionToken?'Sign in to access available telemetry.':'No verified aircraft data. The radar will remain empty.');
+ $('mapwrap').querySelector('.map-note').textContent=mapImage?'Custom map · '+(calibration?'user-calibrated positions':'calibration required'):'Provided PTFS map · reference-traced airspace/waypoints · '+(calibration?'user-calibrated positions':'aircraft calibration pending');
+}
+async function loadTraffic(){
+ if(trafficServer==='rp'||!API_ORIGIN||!sessionToken){liveFeed={status:'unavailable',flights:[]};flights=[];updateTrafficStatus();renderMap();return;}
+ const generation=++requestGeneration,server=trafficServer;
+ try{const d=await api('traffic?server='+server);if(generation!==requestGeneration||server!==trafficServer)return;
+ liveFeed=d;flights=d.status==='available'&&Array.isArray(d.flights)?d.flights:[];
+ for(const f of flights){const pt=xy(f);if(pt){const history=trail.get(f.id)||[];let last=history.at(-1);if(!last||last[0]!==pt[0]||last[1]!==pt[1])history.push(pt);trail.set(f.id,history.slice(-90));}}
+ for(const id of trail.keys())if(!flights.some(f=>f.id===id))trail.delete(id);
+ if(selected&&!flights.some(f=>f.id===selected)){selected=null;if(view==='flight')showTraffic();}
+ }catch(e){if(generation!==requestGeneration)return;liveFeed={status:'unavailable',flights:[]};flights=[];trail.clear();}
+ updateTrafficStatus();renderMap();if($('filterPop').hidden)filterUI();if(view==='traffic'&&document.activeElement?.id!=='trafficSearch')showTraffic();if(view==='flight'&&selected)showFlight(selected);
+}
+function renderMap(){
+ let sect=$('sectorLayer'),labels=$('islandLabelLayer'),loc=$('localLayer'),wp=$('waypointLayer'),ap=$('airportLayer'),pl=$('planeLayer'),rt=$('routeLayer');[sect,labels,loc,wp,ap,pl,rt].forEach(e=>e.replaceChildren());
+ $('gridLayer').style.display=filters.grid?'':'none';
+ for(const [name,points,x,y] of DATA.sectors){if(filters.sectors&&!mapImage){let active=state.positions.some(p=>airport(p.airport)?.[2].toUpperCase()+' CONTROL'===name);add(sect,'polygon',{points,fill:active?'#063b2a1c':'none',stroke:'#2fbf88','stroke-width':1.5,'stroke-linejoin':'round'});if(filters.names)add(sect,'text',{x,y,class:'region'},name)}}
+ $('referenceMap').style.display=mapImage?'none':'';$('customMap').style.display=mapImage?'':'none';if(mapImage)$('customMap').setAttribute('href',mapImage);
+ for(let i=0;i<DATA.airports.length;i++){
+ const a=DATA.airports[i], [code,name,island,x,y,kind]=a, big=largeCodes.includes(code), active=['C','T','G','A'].some(p=>posFor(code,p));
+ if(filters.local&&!mapImage){let zone=DATA.airportSectors.find(z=>z[0]===code);if(zone)add(loc,zone[2]===false?'polyline':'polygon',{points:zone[1],fill:active&&zone[2]!==false?'#138b5045':'none',stroke:active?'#54e7a2':'#e0e8e4','stroke-width':active?1.8:1.05,'stroke-opacity':.9,'stroke-linejoin':'round'});}
+ if(!filters.airports||mapImage)continue;
+ const g=add(ap,'g',{transform:'translate('+x+' '+y+')',class:'clickable',tabindex:'0',role:'button','aria-label':name});const hit=add(g,'rect',{x:-28,y:-16,width:big?94:60,height:big?46:32,rx:4,fill:'transparent'});
+ if(kind==='special'){add(g,'path',{d:code==='IORG'?'M-5 3L0 -8 5 3ZM-8 4H8':'M-9 0H9L5 5H-5Z',fill:'none',stroke:'#9fd2c0','stroke-width':1.2});}else{add(g,'circle',{r:3.5,stroke:'#e0ece4',fill:'#0e1714','stroke-width':1.3});add(g,'path',{d:'M-7 5L8 -6',stroke:'#bbc9bd','stroke-width':1.3});}
+ add(g,'text',{x:0,y:-11,'text-anchor':'middle',class:'airport-label'},code==='CVN'?'USS CARRIER':code==='HMS'?'HMS CARRIER':code==='IORG'?'OIL RIG':code);
+ if(big){let y2=9;['C','T','G','A'].forEach((p,j)=>{let b=add(g,'g',{transform:'translate('+(-28+j*14)+' '+y2+')',class:'clickable',tabindex:'0',role:'button','aria-label':code+' '+p});add(b,'rect',{width:12,height:13,rx:2,fill:posFor(code,p)?'#185439':'#222c28',stroke:posFor(code,p)?'#54bd8a':'#53605a','stroke-width':.6});add(b,'text',{x:6,y:9.5,fill:'#f2f7f3','font-size':9,'font-weight':700,'text-anchor':'middle'},p);b.addEventListener('click',e=>{e.stopPropagation();showPosition(code,p)});b.addEventListener('pointerenter',()=>showPosition(code,p));b.addEventListener('keydown',e=>{if(e.key==='Enter'){e.stopPropagation();showPosition(code,p)}})});
+ let c=counts(code);add(g,'text',{x:33,y:8,fill:'#46df9d','font-size':9},'▲'+c[0]);add(g,'text',{x:33,y:18,fill:'#c2a8ff','font-size':9},'■'+c[1]);add(g,'text',{x:33,y:28,fill:'#ffc176','font-size':9},'▼'+c[2]);}
+ g.addEventListener('click',()=>showAirport(code));g.addEventListener('keydown',e=>{if(e.key==='Enter')showAirport(code)});
+ }
+ if(filters.waypoints&&!mapImage)for(const [n,x,y] of DATA.waypoints){add(wp,'path',{d:'M'+x+' '+(y-5)+'l3 6h-6Z',fill:'none',stroke:'#7a9389','stroke-width':.9});add(wp,'text',{x,y:y+11,class:'waypoint-label','text-anchor':'middle'},n)}
+ if(selected&&filters.paths){const history=trail.get(selected)||[];if(history.length>1)add(rt,'polyline',{points:history.map(p=>p.join(',')).join(' '),fill:'none',stroke:'#37e5a0','stroke-width':2});}
+ let visible=flights.filter(f=>filters.aircraft&&(filters.airline==='All airlines'||filters.airline===f.airline)&&(filters.type==='All aircraft'||filters.type===f.aircraft));$('trafficCount').textContent=liveFeed.status==='available'?visible.length+' aircraft · '+visible.filter(f=>xy(f)).length+' plotted':'No aircraft data';
+ for(const f of visible){let pt=xy(f);if(!pt)continue;let [x,y]=pt,heading=Number.isFinite(f.heading)?f.heading:0;const g=add(pl,'g',{transform:'translate('+x+' '+y+')',class:'clickable',tabindex:'0',role:'button','aria-label':f.callsign});add(g,'circle',{r:18,fill:'transparent'});if(f.id===selected)add(g,'circle',{r:15,fill:'#37e5a024',stroke:'#37e5a0','stroke-width':1});add(g,'use',{href:'#plane-shape',transform:'rotate('+heading+') scale(.85)',color:f.id===selected?'#32df9c':'#ffffff'});add(g,'text',{x:0,y:20,'text-anchor':'middle',class:'aircraft-label'},f.callsign);g.addEventListener('click',()=>showFlight(f.id));g.addEventListener('keydown',e=>{if(e.key==='Enter')showFlight(f.id)});}
+ $('world').setAttribute('transform','translate('+tx+' '+ty+') scale('+zoom+')');
+}
+function toast(msg){$('toast').textContent=msg;$('toast').hidden=false;clearTimeout(toast.timer);toast.timer=setTimeout(()=>$('toast').hidden=true,4200)}
+async function api(path,body){if(!API_ORIGIN)throw Error('Backend not connected yet. The map and filters work offline.');if(!sessionToken)throw Error('Sign in with GitHub to use this feature.');let r=await fetch(API_ORIGIN+'/api/'+path,{method:body?'POST':'GET',headers:{'Authorization':'Bearer '+sessionToken,...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{}),credentials:'omit',cache:'no-store',redirect:'error'});let data=await r.json();if(r.status===401){sessionToken='';try{sessionStorage.removeItem('ghost-session')}catch{};state={me:null,plans:[],positions:[]};$('adminNav').hidden=true;}if(!r.ok)throw Error(data.error||'Request failed');return data}
+async function authenticateFromCallback(){const hash=new URLSearchParams(location.hash.slice(1));const ticket=hash.get('ghost_ticket');if(!ticket)return;history.replaceState(null,'',location.pathname+location.search);if(!API_ORIGIN||!/^[a-f0-9]{64}$/.test(ticket))return;try{const response=await fetch(API_ORIGIN+'/auth/exchange',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({ticket}),credentials:'omit',redirect:'error'});const d=await response.json();if(!response.ok||!/^[a-f0-9]{64}$/.test(d.token||''))throw Error('Sign-in expired. Please try again.');sessionToken=d.token;try{sessionStorage.setItem('ghost-session',sessionToken)}catch{};await refresh();await loadTraffic();toast('Signed in.');}catch(e){toast(e.message)}}
+async function signOut(){try{await api('logout',{})}catch(e){return toast('Unable to revoke session. Try again when online.')}sessionToken='';try{sessionStorage.removeItem('ghost-session')}catch{};state={me:null,plans:[],positions:[]};flights=[];trail.clear();$('adminNav').hidden=true;updateTrafficStatus();renderMap();showAccount();}
+
+async function refresh(){try{state=await api('state');$('adminNav').hidden=!state.me?.admin;renderMap()}catch(e){if(!state.me) $('adminNav').hidden=true;}}
+function openPanel(title,html,which){view=which;$('drawerTitle').textContent=title;$('drawerBody').innerHTML=html;$('drawer').hidden=false;document.querySelectorAll('.rail button').forEach(b=>b.classList.toggle('active',b.dataset.tool===which));}
+function closePanel(){calPick=null;$('radar').style.cursor='';view='radar';$('drawer').hidden=true;selected=null;$('popup').hidden=true;renderMap();document.querySelectorAll('.rail button').forEach(b=>b.classList.toggle('active',b.dataset.tool==='radar'))}
+function showPosition(code,p){let a=airport(code),s=posFor(code,p),title={C:a[2]+' Control',T:a[1]+' Tower',G:a[1]+' Ground',A:a[1]+' ATIS'}[p];$('popup').innerHTML='<div class="row"><h3>'+E(title)+'</h3><button data-action="close-popup">×</button></div>'+(s?'<div class="smallcaps">'+'GHOST SPACE POSITION / NOT LIVE ATC24'+'</div><div class="kv"><div><span>Controller</span>'+E(s.name)+'</div><div><span>Frequency</span><b class="mono">'+E(s.frequency)+'</b></div><div><span>Online</span>'+Math.floor((Date.now()-s.started)/60000)+' min</div></div>'+(p==='A'?'<pre>'+E(s.atis||'No ATIS message')+'</pre>':''):'<p class="muted">Offline / unstaffed</p>');$('popup').hidden=false}
+function showFlight(id){selected=id;$('popup').hidden=true;let f=flights.find(x=>x.id===id);if(!f)return;let a=airport(f.dep),b=airport(f.arr);openPanel(f.callsign,'<div class="smallcaps">ATC24 '+E(trafficServer)+' / FEED TELEMETRY</div><div class="section"><div class="row"><strong>'+E(f.aircraft)+'</strong><span class="green">✈</span></div><p class="muted">'+E(f.airline)+'</p><div class="route"><strong>'+E(f.dep||'—')+'</strong><div class="line"></div><strong>'+E(f.arr||'—')+'</strong></div><div class="row muted"><span>'+E(a?.[1]||'Not reported')+'</span><span>'+E(b?.[1]||'Not reported')+'</span></div></div><div class="stats"><div class="stat"><span>Altitude</span><strong>'+formatValue(f.alt,' ft')+'</strong></div><div class="stat"><span>Speed</span><strong>'+formatValue(f.speed,' kt')+'</strong></div><div class="stat"><span>Heading</span><strong>'+formatValue(f.heading,'°')+'</strong></div></div><div class="section kv"><h3>Reported flight information</h3><div><span>Pilot</span>'+E(f.pilot)+'</div><div><span>Route</span>'+E(f.route||'Not reported')+'</div><div><span>Dep. gate</span>'+E(f.depGate||'Not reported')+'</div><div><span>Arr. gate</span>'+E(f.arrGate||'Not reported')+'</div><div><span>World X / Z</span>'+formatValue(f.x)+' / '+formatValue(f.z)+'</div><div><span>Ground state</span>'+ (f.ground===true?'On ground':f.ground===false?'Airborne':'Not reported')+'</div></div><button data-action="follow" '+(xy(f)?'':'disabled')+'>Center aircraft</button><button data-action="report-flight">Report flight</button><p class="muted">Data is from the documented ATC24 community relay. Unknown fields are left blank. Location is only plotted when a map is calibrated.</p>','flight');renderMap()}
+function showTraffic(){let list=flights;const q=trafficQuery.toLowerCase();list=list.filter(f=>(f.callsign+' '+f.aircraft+' '+f.pilot+' '+f.airline).toLowerCase().includes(q));openPanel('Server aircraft','<div class="smallcaps">'+(trafficServer==='rp'?'CUSTOM RP SERVER':'ATC24 '+E(trafficServer.toUpperCase()))+'</div><div class="section"><div class="row"><strong>'+flights.length+' aircraft</strong><span class="'+(liveFeed.status==='available'?'green':'muted')+'">'+E(liveFeed.status)+'</span></div><p class="muted">'+(liveFeed.fetchedAt?'Last received '+fmt(liveFeed.fetchedAt):'Waiting for verified data')+'</p><button data-action="reload-traffic">Refresh feed</button><button data-tool="mapsetup">'+(calibration?'Map calibration':'Calibrate radar map')+'</button></div><label for="trafficSearch">Search all server aircraft (ignores map filters)</label><input id="trafficSearch" placeholder="Callsign, aircraft or pilot" value="'+E(trafficQuery)+'"><p class="muted">Only real feed records are shown. Individual public or private Roblox servers are unsupported by this source.</p>'+(list.length?list.map(f=>'<div class="list-item"><button data-flight="'+E(f.id)+'" class="row"><b>'+E(f.callsign)+'</b><span>'+E(f.aircraft)+'</span></button><span class="muted">'+E(f.dep||'—')+' → '+E(f.arr||'—')+' · '+formatValue(f.alt,' ft')+' · '+formatValue(f.speed,' kt')+'</span></div>').join(''):'<div class="empty">No aircraft available from this server.</div>'),'traffic');$('trafficSearch').oninput=e=>{const cursor=e.target.selectionStart;trafficQuery=e.target.value;showTraffic();$('trafficSearch').focus();$('trafficSearch').setSelectionRange(cursor,cursor)}}
+function showMapSetup(){openPanel('Map setup','<div class="section"><h3>Accurate PTFS map layer</h3><p class="muted">The default map is the image you provided, recolored at display time. Boundaries and waypoint markers are registered to the provided screenshots. Airport-marker locations and small text remain approximate. Optionally select another map you own or have permission to use; it stays in this tab.</p><label for="mapFile">PNG, JPEG or WebP map</label><input id="mapFile" type="file" accept="image/png,image/jpeg,image/webp"><button data-action="remove-map">Restore provided map</button></div><form id="calForm" class="form"><h3>Coordinate calibration</h3><p class="muted">Select a stationary aircraft whose exact map position you know, then click its actual location on the map. Repeat for a second distant point on a different island. Alternatively enter two verified world X/Z and pixel pairs. No positions are guessed.</p>'+[1,2].map(n=>'<div class="section"><h3>Reference point '+n+'</h3><div class="row"><select id="anchor'+n+'" aria-label="Reference aircraft '+n+'"><option value="">Choose aircraft</option>'+flights.filter(f=>Number.isFinite(f.x)&&Number.isFinite(f.z)).map(f=>'<option value="'+E(f.id)+'">'+E(f.callsign)+(f.ground===true?' · on ground':'')+'</option>').join('')+'</select><button type="button" data-cal-pick="'+n+'">Pick map point</button></div><div class="grid2"><div><label>World X</label><input name="x'+n+'" type="number" step="any" required value="'+(calibration?.['x'+n]??'')+'"></div><div><label>World Z</label><input name="z'+n+'" type="number" step="any" required value="'+(calibration?.['z'+n]??'')+'"></div><div><label>Map X (0–1280)</label><input name="px'+n+'" type="number" min="0" max="1280" step="any" required value="'+(calibration?.['px'+n]??'')+'"></div><div><label>Map Y (0–1012)</label><input name="py'+n+'" type="number" min="0" max="1012" step="any" required value="'+(calibration?.['py'+n]??'')+'"></div></div></div>').join('')+'<button class="primary" type="submit">Apply calibration</button></form><p class="muted">Verified matching world coordinates are needed before aircraft can be plotted on the provided or custom map. No positions are guessed.</p>','mapsetup');
+ $('mapFile').onchange=e=>{const file=e.target.files[0];if(!file)return;if(!['image/png','image/jpeg','image/webp'].includes(file.type)||file.size>15000000)return toast('Choose a PNG, JPEG or WebP under 15 MB.');const reader=new FileReader();reader.onload=()=>{mapImage=reader.result;calibration=null;trail.clear();updateTrafficStatus();renderMap();toast('Local map loaded. Calibrate to plot aircraft.');showMapSetup()};reader.readAsDataURL(file)};
+ $('calForm').onsubmit=e=>{e.preventDefault();const c=Object.fromEntries([...new FormData(e.target)].map(([k,v])=>[k,Number(v)]));if(Object.values(c).some(v=>!Number.isFinite(v))||c.x1===c.x2||c.z1===c.z2||c.px1===c.px2||c.py1===c.py2)return toast('Use two distinct, verified coordinate pairs.');calibration=c;if(!mapImage)try{localStorage.setItem('ghost-calibration-v1',JSON.stringify(c))}catch{}trail.clear();updateTrafficStatus();renderMap();toast(mapImage?'Calibration applied to this tab.':'Map calibration saved on this browser.');};
+}
+function airportCard(a){let c=counts(a[0]);return '<div class="list-item"><button data-airport="'+a[0]+'" class="row"><b>'+a[0]+'</b><span>'+E(a[1])+'</span></button><div class="traffic"><span class="up">▲ '+c[0]+' departures</span><span class="ground">■ '+c[1]+' ground</span><span class="down">▼ '+c[2]+' arrivals</span></div></div>'}
+function showAirport(code){panelAirport=code;selected=null;let a=airport(code),c=counts(code),p=['C','T','G','A'].map(p=>'<button class="'+(posFor(code,p)?'on':'')+'" data-position="'+code+':'+p+'">'+p+'</button>').join('');openPanel(code+' · '+a[1],'<div class="smallcaps">'+E(a[2])+' / ATC24 FEED</div><div class="stats"><div class="stat"><span>Departing</span><strong class="up">'+c[0]+'</strong></div><div class="stat"><span>Ground</span><strong class="ground">'+c[1]+'</strong></div><div class="stat"><span>Arriving</span><strong class="down">'+c[2]+'</strong></div></div><div class="section"><h3>ATC positions</h3><div class="position">'+p+'</div><p class="muted">C Control · T Tower · G Ground · A ATIS</p></div><div class="section"><h3>Filed route traffic</h3><p class="muted">Airport phase counters require verified airport geometry and tracking states.</p>'+flights.filter(f=>f.dep===code||f.arr===code).map(f=>'<div class="list-item"><button data-flight="'+f.id+'">'+E(f.callsign)+' · '+E(f.aircraft)+'</button><span class="muted">'+f.dep+' to '+f.arr+'</span></div>').join('')+'</div><a href="https://ptfs.app/charts" target="_blank" rel="noopener noreferrer">Official PTFS ground charts</a><button data-action="plan-from">Create flight from here</button>','airport');renderMap()}
+function showAirports(){openPanel('Airports & traffic','<input id="airportSearch" placeholder="Find an airport or island" aria-label="Find airport"><div id="airportResults">'+DATA.airports.map(airportCard).join('')+'</div><p class="muted">Airport codes from official charts; offshore labels are community or placeholder codes. Airport markers are approximate. Visible boundaries and waypoint markers are traced from your reference charts; missing local boundaries are not fabricated.</p>','airports');$('airportSearch').oninput=e=>{$('airportResults').innerHTML=DATA.airports.filter(a=>a.slice(0,3).join(' ').toLowerCase().includes(e.target.value.toLowerCase())).map(airportCard).join('')}}
+function gates(code){let a=airport(code);return a[5]==='large'?['Unassigned','Demo A1','Demo A2','Demo A3','Demo B1','Demo B2','Demo Cargo 1']:['Unassigned','Demo Stand 1','Demo Stand 2']}
+function showRole(){openPanel('Choose workspace','<div class="smallcaps">WORKSPACE</div><div class="tabs">'+['Pilot','ATC','Observer'].map(r=>'<button data-role="'+r+'" class="'+(r===currentRole?'active':'')+'">'+r+'</button>').join('')+'</div><div class="section"><h3>Pilot</h3><p class="muted">File a flight plan, select departure and arrival stands, route and cruising altitude.</p><button data-tool="pilot">Flight maker</button></div><div class="section"><h3>ATC</h3><p class="muted">Set a simulated control position and ATIS. Shared updates require an assigned server role.</p><button data-tool="atc">ATC workspace</button></div><div class="section"><h3>Observer</h3><p class="muted">Browse reported telemetry, airport boards and map filters.</p><button data-tool="radar">Return to radar</button></div>','roles')}
+function showPilot(dep='IRFD'){currentRole='Pilot';openPanel('Flight maker','<div class="tabs"><button class="active" data-tool="pilot">Pilot</button><button data-tool="atc">ATC</button><button data-tool="radar">Observer</button></div><form class="form" id="planForm"><div><label for="callsign">Callsign</label><input id="callsign" name="callsign" maxlength="12" required placeholder="GHS123"></div><div><label for="airline">Airline</label><select id="airline" name="airline">'+options(DATA.airlines,'Private / other')+'</select></div><div><label for="aircraft">Aircraft</label><select id="aircraft" name="aircraft">'+options(DATA.aircraft,'Boeing 737')+'</select></div><div><label>Departure airport</label><select id="dep" name="dep">'+airportOptions(dep)+'</select></div><div class="grid2"><div><label>Departure gate</label><select id="depGate" name="depGate">'+options(gates(dep))+'</select></div><div><label>Runway (optional)</label><input name="depRunway" placeholder="e.g. 07R" maxlength="8"></div></div><div><label>Arrival airport</label><select id="arr" name="arr">'+airportOptions(dep==='ITKO'?'IRFD':'ITKO')+'</select></div><div class="grid2"><div><label>Arrival gate</label><select id="arrGate" name="arrGate">'+options(gates(dep==='ITKO'?'IRFD':'ITKO'))+'</select></div><div><label>Runway (optional)</label><input name="arrRunway" placeholder="e.g. 06" maxlength="8"></div></div><div class="grid2"><div><label>Min. flight level</label><input name="min" type="number" min="10" max="450" step="10" value="50" required></div><div><label>Max. flight level</label><input name="max" type="number" min="10" max="450" step="10" value="150" required></div></div><div><label>Level</label><select name="level">'+options(['Both','Odd','Even'])+'</select></div><div class="grid2"><div><label>SID (optional)</label><input name="sid" maxlength="25"></div><div><label>STAR (optional)</label><input name="star" maxlength="25"></div></div><div><label>Waypoints</label><textarea name="waypoints" maxlength="200" rows="2" placeholder="Optional navigation waypoints"></textarea></div><p class="muted">Gates and aircraft roster are sample options, not verified per-airport or livery combinations. Flight levels are for simulation only.</p><button class="primary" type="submit">File flight plan</button><div id="planOut"></div></form>','pilot');
+ $('dep').onchange=()=>{$('depGate').innerHTML=options(gates($('dep').value))};$('arr').onchange=()=>{$('arrGate').innerHTML=options(gates($('arr').value))};
+ $('planForm').onsubmit=async e=>{e.preventDefault();let p=Object.fromEntries(new FormData(e.target));if(p.dep===p.arr)return toast('Departure and arrival must differ.');try{let result=await api('plan',p);$('planOut').innerHTML='<div class="section"><strong class="green">Plan filed</strong><p>'+E(result.plan.callsign)+' · '+result.plan.dep+' DCT '+result.plan.arr+'</p><p class="mono">FL'+result.plan.altitude+'</p><button type="button" data-tool="plans">View saved plans</button></div>';toast('Flight plan saved to your account.');refresh()}catch(e){toast(e.message)}};
+}
+function showPlans(){openPanel('My flight plans',state.plans.length?state.plans.map(({id,payload:p,created_at})=>'<div class="section"><div class="row"><strong>'+E(p.callsign)+'</strong><span class="green mono">FL'+p.altitude+'</span></div><p>'+p.dep+' to '+p.arr+'</p><p class="muted">'+E(p.airline)+' · '+E(p.aircraft)+'<br>'+E(p.depGate)+' / '+E(p.arrGate)+'<br>'+E(p.waypoints||'Direct')+'<br>'+fmt(created_at)+'</p><button class="danger" data-delete="'+id+'">Delete plan</button></div>').join(''):'<div class="empty">No saved plans yet.</div><button data-tool="pilot" class="primary">Create a flight plan</button>','plans')}
+function showATC(){currentRole='ATC';const allowed=state.me?.admin||state.me?.role==='atc';openPanel('ATC workspace','<div class="tabs"><button data-tool="pilot">Pilot</button><button class="active" data-tool="atc">ATC</button><button data-tool="radar">Observer</button></div><div class="section"><strong class="'+(allowed?'green':'muted')+'">'+(allowed?'Authorized simulation controller':'Observer / practice only')+'</strong><p class="muted">'+(allowed?'Your shared positions are stored on Ghost Space, not in Roblox.':'Only approved ATC or administrators can publish positions.')+'</p></div><form id="atcForm" class="form"><div><label>Airport</label><select name="airport">'+airportOptions('IRFD')+'</select></div><div><label>Position</label><select name="position"><option value="C">Control</option><option value="T">Tower</option><option value="G">Ground</option><option value="A">ATIS</option></select></div><div><label>Frequency (simulation)</label><input name="frequency" value="118.100" pattern="[0-9]{3}[.][0-9]{3}" required></div><div><label>ATIS message</label><textarea name="atis" rows="5" maxlength="1000" placeholder="Info F, wind, runway in use, QNH..."></textarea></div><button class="primary" type="submit" '+(allowed?'':'disabled')+'>Publish position</button><button type="button" id="releasePosition" '+(allowed?'':'disabled')+'>Release position</button></form><div class="section"><h3>Ghost Space staffed positions</h3>'+(state.positions.length?state.positions.map(p=>'<div class="list-item"><b>'+E(p.airport)+' '+E(p.position)+'</b><span class="muted">'+E(p.name)+' · '+E(p.frequency)+'</span></div>').join(''):'<p class="muted">No shared positions online.</p>')+'</div>','atc');
+ async function send(release){let p=Object.fromEntries(new FormData($('atcForm')));p.release=release;try{await api('atc',p);toast(release?'Position released':'Position published');await refresh();showATC()}catch(e){toast(e.message)}}$('atcForm').onsubmit=e=>{e.preventDefault();send(false)};$('releasePosition').onclick=()=>send(true);}
+async function showAdmin(){if(!state.me?.admin)return toast('Administrator access required.');openPanel('Admin control panel','<p class="muted">Loading securely…</p>','admin');try{let d=await api('admin');if(view!=='admin')return;$('drawerBody').innerHTML='<div class="section"><h3>Account access</h3><div class="smallcaps">SERVER-AUTHORIZED ACCESS</div><p class="muted">Administrative permissions are verified by the server, not the role selector.</p>'+d.users.map(u=>'<div class="list-item"><strong>'+E(u.name)+'</strong><span class="muted">'+E(u.role)+(u.banned?' · Suspended':'')+'</span>'+(u.id===state.me.id?' <span class="green">Your account</span>':'<select data-user-role="'+E(u.id)+'">'+options(['observer','pilot','atc','admin'],u.role)+'</select><button data-ban="'+E(u.id)+'" data-banned="'+u.banned+'" class="danger">'+(u.banned?'Restore':'Suspend')+'</button>')+'</div>').join('')+'</div><div class="section"><h3>Reports</h3>'+(d.reports.length?d.reports.map(r=>'<div class="list-item"><span>'+E(r.message)+'</span><span class="muted">'+E(r.status)+' · '+fmt(r.created_at)+'</span>'+(r.status==='open'?'<button data-resolve="'+E(r.id)+'">Resolve</button>':'')+'</div>').join(''):'<p class="muted">No reports.</p>')+'</div><div class="section"><h3>Filed flight plans</h3>'+(d.plans.length?d.plans.map(p=>'<div class="list-item"><b>'+E(p.payload.callsign)+' · '+E(p.payload.dep)+' to '+E(p.payload.arr)+'</b><button class="danger" data-remove-plan="'+E(p.id)+'">Remove plan</button></div>').join(''):'<p class="muted">No plans filed.</p>')+'</div><div class="section"><h3>Audit log</h3>'+(d.audit.length?d.audit.map(a=>'<div class="list-item"><b>'+E(a.action)+'</b><span class="muted">'+E(a.detail)+' · '+fmt(a.created_at)+'</span></div>').join(''):'<p class="muted">No actions yet.</p>')+'</div>'}catch(e){$('drawerBody').textContent=e.message}}
+function showHelp(){openPanel('Help & safety','<div class="section"><h3>Simulation only</h3><p class="muted">Ghost Space is an independent fan project, not affiliated with Roblox or PTFS. The radar uses documented ATC24 feed data when available, and never creates fake aircraft. The original provided map is used as the background; airport and sector overlays are approximate and the aircraft world-coordinate calibration is pending. Never use it for real-world aviation.</p><a href="https://ptfs.app/charts" target="_blank" rel="noopener noreferrer">Official airport charts</a></div><div class="section"><h3>Report an issue</h3><form id="reportForm" class="form"><textarea name="message" rows="5" required minlength="5" maxlength="1000" placeholder="Describe an issue, unsafe behavior or incorrect information. Do not include personal information."></textarea><button type="submit" class="primary">Submit report</button></form></div><div class="section"><h3>Privacy</h3><p class="muted">Sign-in uses the hosting platform. Your saved plans and role are account-linked. Filters are stored only in your browser. Avoid sharing real personal information in callsigns or ATIS.</p></div>','help');$('reportForm').onsubmit=async e=>{e.preventDefault();try{await api('report',Object.fromEntries(new FormData(e.target)));e.target.reset();toast('Report submitted.')}catch(e){toast(e.message)}}}
+function showAccount(){openPanel('Account',state.me?'<div class="section"><h3>'+E(state.me.name)+'</h3><p class="muted">'+(state.me.owner?'Owner':E(state.me.role))+' · authenticated GitHub account</p><p class="muted">Choose a workspace separately from server permissions.</p></div><button data-tool="roles">Choose workspace</button>'+(state.me.admin?'<button data-tool="admin">Admin control panel</button>':'')+'<button data-action="signout">Sign out</button>':!API_ORIGIN?'<div class="section"><h3>Offline map mode</h3><p class="muted">This radar is hosted directly on GitHub Pages. The independent database and sign-in service have not been deployed yet. Zoom, map markers, waypoints, map calibration and filters work offline. Shared plans, admin and aircraft telemetry remain unavailable.</p></div>':'<p class="muted">Sign in to save plans and access authorized features.</p><a href="'+E(API_ORIGIN)+'/auth/start">Sign in with GitHub</a>','account')}
+function tool(t){switch(t){case'radar':closePanel();break;case'pilot':showPilot();break;case'atc':showATC();break;case'airports':showAirports();break;case'traffic':showTraffic();break;case'mapsetup':showMapSetup();break;case'plans':showPlans();break;case'roles':showRole();break;case'account':showAccount();break;case'admin':showAdmin();break;case'help':showHelp();break}}
+document.addEventListener('click',async e=>{let b=e.target.closest('button');if(!b)return;if(b.dataset.calPick){const n=Number(b.dataset.calPick),f=flights.find(f=>f.id===$('anchor'+n).value);if(!f)return toast('Select an aircraft with reported coordinates first.');const form=$('calForm');form.elements['x'+n].value=f.x;form.elements['z'+n].value=f.z;calPick=n;radar.style.cursor='crosshair';toast('Click the exact location of '+f.callsign+' on the map.');return}if(b.dataset.tool)tool(b.dataset.tool);if(b.dataset.airport)showAirport(b.dataset.airport);if(b.dataset.flight)showFlight(b.dataset.flight);if(b.dataset.position)showPosition(...b.dataset.position.split(':'));if(b.dataset.role){currentRole=b.dataset.role;tool(currentRole==='Pilot'?'pilot':currentRole==='ATC'?'atc':'radar')}if(b.dataset.action==='close-popup')$('popup').hidden=true;if(b.dataset.action==='plan-from')showPilot(panelAirport);if(b.dataset.action==='follow'&&selected){let f=flights.find(x=>x.id===selected),pt=f&&xy(f);if(pt){let [x,y]=pt;zoom=2;tx=652-x*zoom;ty=540-y*zoom;renderMap()}}if(b.dataset.action==='signout')signOut();if(b.dataset.action==='reload-traffic')loadTraffic();if(b.dataset.action==='remove-map'){mapImage='';calibration=null;try{localStorage.removeItem('ghost-calibration-v1')}catch{}trail.clear();renderMap();updateTrafficStatus();showMapSetup();}if(b.dataset.action==='report-flight'){let c=flights.find(f=>f.id===selected)?.callsign;showHelp();document.querySelector('#reportForm textarea').value='Flight '+c+': '}
+ try{if(b.dataset.delete&&confirm('Delete this flight plan?')){await api('plan/delete',{id:b.dataset.delete});await refresh();showPlans();toast('Plan deleted.')}if(b.dataset.ban&&confirm('Confirm account status change?')){await api('admin',{action:'ban',user:b.dataset.ban,banned:b.dataset.banned==='0'});showAdmin();toast('Account updated.')}if(b.dataset.resolve){await api('admin',{action:'resolve',id:b.dataset.resolve});showAdmin();toast('Report resolved.')}if(b.dataset.removePlan&&confirm('Remove this filed plan?')){await api('admin',{action:'removePlan',id:b.dataset.removePlan});await refresh();showAdmin();toast('Plan removed.')}}catch(e){toast(e.message)}
+});
+document.addEventListener('change',async e=>{if(e.target.dataset.userRole){try{await api('admin',{action:'role',user:e.target.dataset.userRole,role:e.target.value});toast('Role updated.');showAdmin()}catch(e){toast(e.message);showAdmin()}}});
+$('closeDrawer').onclick=closePanel;$('roleButton').onclick=()=>view==='roles'?closePanel():showRole();$('accountButton').onclick=showAccount;
+const labels={sectors:'Island / control boundaries',local:'Airport sectors',airports:'Airports and spawn locations',aircraft:'Aircraft and callsigns',waypoints:'Waypoints',grid:'Radar grid',paths:'Selected flight path',names:'Control airspace names'};
+function filterUI(){$('filterList').innerHTML=Object.entries(labels).map(([k,v])=>'<label><input type="checkbox" data-filter="'+k+'" '+(filters[k]?'checked':'')+'>'+v+'</label>').join('');$('airlineFilter').innerHTML=options(['All airlines',...new Set([...DATA.airlines,...flights.map(f=>f.airline)])],filters.airline);$('aircraftFilter').innerHTML=options(['All aircraft',...new Set([...DATA.aircraft,...flights.map(f=>f.aircraft)])],filters.type)}
+function saveFilters(){try{localStorage.setItem('ghost-filters-v2',JSON.stringify(filters))}catch{}renderMap()}
+$('filterButton').onclick=()=>{$('filterPop').hidden=!$('filterPop').hidden;$('filterButton').setAttribute('aria-expanded',!$('filterPop').hidden)};$('filterList').onchange=e=>{if(e.target.dataset.filter){filters[e.target.dataset.filter]=e.target.checked;saveFilters()}};$('airlineFilter').onchange=e=>{filters.airline=e.target.value;saveFilters()};$('aircraftFilter').onchange=e=>{filters.type=e.target.value;saveFilters()};$('resetFilters').onclick=()=>{filters={...defaultFilters};filterUI();saveFilters()};filterUI();
+$('search').oninput=e=>{let q=e.target.value.trim().toLowerCase();$('results').hidden=!q;if(!q)return;let f=flights.filter(f=>(f.callsign+' '+f.airline+' '+f.pilot).toLowerCase().includes(q)).slice(0,7);let a=DATA.airports.filter(a=>a.slice(0,3).join(' ').toLowerCase().includes(q)).slice(0,7);$('results').innerHTML=f.map(f=>'<button data-flight="'+f.id+'">✈ '+E(f.callsign)+' · '+E(f.airline)+'</button>').join('')+a.map(a=>'<button data-airport="'+a[0]+'">'+a[0]+' · '+E(a[1])+'</button>').join('')+(!f.length&&!a.length?'<p class="empty" style="padding:10px">No matches</p>':'')};$('results').onclick=()=>{$('results').hidden=true;$('search').value=''};document.addEventListener('click',e=>{if(!e.target.closest('.search'))$('results').hidden=true;if(!e.target.closest('#filterPop')&&!e.target.closest('#filterButton'))$('filterPop').hidden=true});
+function zoomAt(f,x=652,y=540){let z=Math.max(.45,Math.min(5,zoom*f));tx=x-(x-tx)*z/zoom;ty=y-(y-ty)*z/zoom;zoom=z;renderMap()}
+$('zoomIn').onclick=()=>zoomAt(1.25);$('zoomOut').onclick=()=>zoomAt(.8);$('resetMap').onclick=()=>{zoom=1;tx=ty=0;renderMap()};let radar=$('radar'),drag=null;
+function svgPoint(e){let p=radar.createSVGPoint();p.x=e.clientX;p.y=e.clientY;return p.matrixTransform(radar.getScreenCTM().inverse())}
+radar.addEventListener('wheel',e=>{e.preventDefault();let p=svgPoint(e);zoomAt(e.deltaY<0?1.12:.89,p.x,p.y)},{passive:false});
+radar.addEventListener('click',e=>{if(!calPick||view!=='mapsetup')return;const p=svgPoint(e),x=(p.x-tx)/zoom,y=(p.y-ty)/zoom;if(x<0||x>1280||y<0||y>1012)return toast('Choose a point inside the map image.');e.stopImmediatePropagation();const form=$('calForm');form.elements['px'+calPick].value=x.toFixed(2);form.elements['py'+calPick].value=y.toFixed(2);calPick=null;radar.style.cursor='';toast('Map reference captured.');},true);
+radar.addEventListener('pointerdown',e=>{if(calPick||e.target.closest('.clickable'))return;let p=svgPoint(e);drag={x:p.x,y:p.y,tx,ty};radar.setPointerCapture(e.pointerId)});
+radar.addEventListener('pointermove',e=>{if(!drag)return;let p=svgPoint(e);tx=drag.tx+p.x-drag.x;ty=drag.ty+p.y-drag.y;$('world').setAttribute('transform','translate('+tx+' '+ty+') scale('+zoom+')')});radar.addEventListener('pointerup',()=>drag=null);radar.addEventListener('pointercancel',()=>drag=null);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closePanel();$('filterPop').hidden=true;}});
+$('serverSelect').onchange=e=>{trafficServer=e.target.value;try{localStorage.setItem('ghost-server',trafficServer)}catch{}flights=[];selected=null;trail.clear();liveFeed={status:'connecting',flights:[]};updateTrafficStatus();renderMap();if(view==='traffic'||view==='flight')showTraffic();loadTraffic()};renderMap();refresh();updateTrafficStatus();loadTraffic();authenticateFromCallback();setInterval(()=>{if(view!=='admin'&&view!=='pilot'&&view!=='atc')refresh()},30000);setInterval(()=>{if(!document.hidden)loadTraffic()},20000);
+</script></body></html>

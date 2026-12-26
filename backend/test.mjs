@@ -1,0 +1,48 @@
+import assert from 'node:assert/strict';
+import {DatabaseSync} from 'node:sqlite';
+import fs from 'node:fs';
+import worker from './index.mjs';
+const db=new DatabaseSync(':memory:');
+for(const f of fs.readdirSync(new URL('./migrations/',import.meta.url)).sort())db.exec(fs.readFileSync(new URL('./migrations/'+f,import.meta.url),'utf8'));
+const env={GITHUB_CLIENT_ID:'test-client',GITHUB_CLIENT_SECRET:'fixture-not-real',OWNER_GITHUB_ID:'373827808',DB:{prepare(q){return {bind(...args){const s=db.prepare(q);return {first:async()=>s.get(...args),all:async()=>({results:s.all(...args)}),run:async()=>({meta:{changes:Number(s.run(...args).changes)}})}}}}}};
+const site='https://ghost-space-api.test.workers.dev',origin='https://ghostwing64.github.io';
+const hit=(path,token,body,from=origin,headers={})=>worker.fetch(new Request(site+path,{method:body?'POST':'GET',headers:{Origin:from,...(token?{Authorization:'Bearer '+token}:{}),...(body?{'Content-Type':'application/json'}:{}),...headers},...(body?{body:JSON.stringify(body)}:{})}),env);
+assert.equal((await hit('/api/admin')).status,401);
+assert.equal((await hit('/api/state',null,null,origin,{'oai-authenticated-user-id':'373827808'})).status,401);
+assert.equal((await hit('/api/state',null,null,'https://evil.site')).status,403);
+assert.equal((await hit('/auth/callback?state=bad&code=x')).status,403);
+let currentProfile={id:12345,login:'visitor'};
+globalThis.fetch=async (url,options)=>{
+ if(url==='https://github.com/login/oauth/access_token')return Response.json({access_token:'fixture'});
+ if(url==='https://api.github.com/user')return Response.json(currentProfile);
+ throw Error('unexpected network request');
+};
+async function signin(profile){
+ currentProfile=profile;
+ const start=await hit('/auth/start');assert.equal(start.status,303);
+ const state=new URL(start.headers.get('Location')).searchParams.get('state');
+ const cookie=start.headers.get('Set-Cookie').split(';')[0];
+ const cb=await hit('/auth/callback?state='+state+'&code=test',null,null,origin,{Cookie:cookie});assert.equal(cb.status,303);
+ const ticket=new URLSearchParams(new URL(cb.headers.get('Location')).hash.slice(1)).get('ghost_ticket');
+ const ex=await hit('/auth/exchange',null,{ticket});assert.equal(ex.status,200);
+ const token=(await ex.json()).token;
+ assert.equal((await hit('/auth/exchange',null,{ticket})).status,401);
+ return token;
+}
+const visitor=await signin({id:12345,login:'visitor'});
+assert.equal((await (await hit('/api/state',visitor)).json()).me.admin,false);
+assert.equal((await hit('/api/admin',visitor)).status,403);
+const owner=await signin({id:373827808,login:'GhostWing64'});
+assert.equal((await (await hit('/api/state',owner)).json()).me.owner,true);
+assert.equal((await hit('/api/admin',owner)).status,200);
+assert.equal((await hit('/api/atc',visitor,{airport:'IRFD',position:'A',frequency:'118.100',atis:'Info F'})).status,403);
+const p={callsign:'GHS123',dep:'IRFD',arr:'ITKO',aircraft:'Boeing 737',airline:'Private / other',min:50,max:150,level:'Odd',depGate:'A1',arrGate:'B2'};
+assert.equal((await hit('/api/plan',visitor,p,'https://evil.site')).status,403);
+assert.equal((await hit('/api/plan',visitor,p)).status,200);
+assert.equal((await (await hit('/api/state',visitor)).json()).plans.length,1);
+assert.equal((await (await hit('/api/state',owner)).json()).plans.length,0);
+assert.equal((await hit('/api/admin',owner,{action:'role',user:'github:12345',role:'atc'})).status,200);
+assert.equal((await hit('/api/atc',visitor,{airport:'IRFD',position:'A',frequency:'118.100',atis:'Info F'})).status,200);
+assert.equal((await hit('/api/logout',visitor,{})).status,200);
+assert.equal((await hit('/api/state',visitor)).status,401);
+console.log('PASS: mocked OAuth sign-in, explicit owner, one-time ticket, spoofed identity rejected, CORS, role checks, plan isolation, ATC authorization, revoked session');
